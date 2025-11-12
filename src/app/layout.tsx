@@ -24,6 +24,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+       <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;700&display=swap"
+          rel="stylesheet"
+        />
+        <link
+  href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap"
+  rel="stylesheet"
+/>
+
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
